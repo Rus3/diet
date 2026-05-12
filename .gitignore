@@ -1,4 +1,4 @@
-*.log
+```
+# Database files
 *.sqlite3
-__pycache__/
-.env
+```
